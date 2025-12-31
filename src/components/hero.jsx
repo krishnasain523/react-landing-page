@@ -13,7 +13,7 @@ export default function Hero() {
 
                 </div>
                 <div className=" md:h-100 md:w-400  rounded-xl mt-20">
-                    <img src="./public/images/inovation.jpg" alt="inovation" className="md:p-15 lg:p-5 rounded-xl" />
+                    <img src="/images/inovation.jpg" alt="inovation" className="md:p-15 lg:p-5 rounded-xl" />
                 </div>
             </main>
         </>

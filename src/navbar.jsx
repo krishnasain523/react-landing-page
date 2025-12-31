@@ -9,7 +9,7 @@ export default function Nav() {
       <nav className="navbar">
         {/* Logo */}
         <img
-          src="./public/images/sammunat.png"
+          src="/images/sammunat.png"
           alt="logo"
           className="logo rounded-4xl lg:ml-50"
         />
